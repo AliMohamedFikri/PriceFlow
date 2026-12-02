@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About PriceFlow</title>
+    <title>Privacy Policy - PriceFlow UK</title>
     <style>
         :root {
             --bg: #08111d;
@@ -76,49 +76,19 @@
         nav {
             display: flex;
             flex-wrap: wrap;
-            gap: 14px;
+            gap: 16px;
         }
 
         nav a {
             text-decoration: none;
             color: var(--muted);
             font-weight: 600;
+            transition: color 0.2s;
         }
 
-        nav a:hover {
-            color: var(--text);
-        }
-
-        .header-actions {
-            display: flex;
-            align-items: center;
-            gap: 14px;
-            flex-wrap: wrap;
-        }
-
-        .lang-switch {
-            display: inline-flex;
-            gap: 6px;
-            padding: 4px;
-            border-radius: 999px;
-            background: rgba(255, 255, 255, 0.04);
-            border: 1px solid rgba(255, 255, 255, 0.08);
-        }
-
-        .lang-btn {
-            border: 0;
-            background: transparent;
-            color: var(--muted);
-            font: inherit;
-            font-weight: 700;
-            padding: 8px 12px;
-            border-radius: 999px;
-            cursor: pointer;
-        }
-
-        .lang-btn.active {
-            background: linear-gradient(135deg, var(--accent), #ffdca2);
-            color: #1b1409;
+        nav a:hover,
+        nav a.active {
+            color: var(--accent);
         }
 
         main {
@@ -151,8 +121,7 @@
         }
 
         .hero p,
-        .panel p,
-        .panel li {
+        .panel p {
             color: var(--muted);
             line-height: 1.7;
         }
@@ -163,35 +132,25 @@
             margin-top: 20px;
         }
 
-        .highlight {
-            background: rgba(255, 191, 77, 0.1);
-            border: 1px solid rgba(255, 191, 77, 0.22);
-            color: #ffe2ae;
-        }
-
-        .actions {
-            margin-top: 20px;
-        }
-
-        .button {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            padding: 12px 18px;
-            border-radius: 999px;
-            text-decoration: none;
-            font-weight: 700;
-            border: 1px solid transparent;
-            background: linear-gradient(135deg, var(--accent), #ffdca2);
-            color: #1b1409;
-        }
-
         footer {
-            max-width: 980px;
-            margin: 0 auto;
-            padding: 0 20px 32px;
+            max-width: 1200px;
+            margin: 32px auto 0;
+            padding: 24px 20px 32px;
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
             color: var(--muted);
             font-size: 0.95rem;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        footer p {
+            margin: 0;
+        }
+
+        footer nav a {
+            font-size: 0.9rem;
         }
 
         @media (max-width: 820px) {
@@ -203,11 +162,6 @@
                 align-items: flex-start;
                 flex-direction: column;
             }
-
-            .header-actions {
-                align-items: flex-start;
-                flex-direction: column;
-            }
         }
     </style>
 </head>
@@ -216,192 +170,47 @@
     <header class="site-header">
         <div class="header-inner">
             <div class="brand">
-                <h1>PriceFlow</h1>
-                <p id="site-tagline">Amazon EG laptop picks for shoppers in Egypt</p>
+                <h1>PriceFlow UK</h1>
+                <p>UK laptop price comparison &amp; deals across major retailers</p>
             </div>
-            <div class="header-actions">
-                <nav>
-                    <a id="nav-home" href="index.html">Home</a>
-                    <a id="nav-articles" href="articles.html">Guides</a>
-                    <a id="nav-about" href="about.html">About</a>
-                    <a id="nav-contact" href="contact.html">Contact</a>
-                </nav>
-                <div class="lang-switch" role="group" aria-label="Language selector">
-                    <button class="lang-btn active" type="button" data-lang="en" aria-pressed="true">EN</button>
-                    <button class="lang-btn" type="button" data-lang="ar" aria-pressed="false">AR</button>
-                </div>
-            </div>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="articles.html">Guides</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </nav>
         </div>
     </header>
 
     <main>
         <section class="hero">
-            <p class="kicker">Legal</p>
+            <p class="kicker">Legal &amp; Compliance</p>
             <h2>Privacy Policy</h2>
+            <p>How PriceFlow UK handles cookies, outbound affiliate tracking, and visitor privacy under UK GDPR principles.</p>
         </section>
 
         <div class="stack">
             <section class="panel">
-                <h3>Data Collection & Cookies</h3>
-                <p>PriceFlow uses cookies and similar tracking technologies to track activity on our service and hold
-                    certain information. Specifically, we use affiliate links that utilize cookies to track outbound
-                    clicks so that we may earn a commission from Amazon Egypt.</p>
+                <h3>Data Collection &amp; Affiliate Cookies</h3>
+                <p>
+                    PriceFlow UK does not require user accounts or collect personal profiles. When you click an outbound product link to a partner retailer (such as Amazon.co.uk or Currys), the retailer or affiliate network may place a referral cookie in your browser strictly to attribute qualifying purchases.
+                </p>
 
-                <h3>Amazon Associates Disclosure</h3>
-                <p>PriceFlow is a participant in the Amazon Services LLC Associates Program, an affiliate advertising
-                    program designed to provide a means for sites to earn advertising fees by advertising and linking to
-                    Amazon.eg.</p>
+                <h3>Amazon EU Associates Disclosure</h3>
+                <p>
+                    PriceFlow UK is a participant in the Amazon EU Associates Programme, an affiliate advertising programme designed to provide a means for sites to earn advertising fees by advertising and linking to Amazon.co.uk.
+                </p>
             </section>
         </div>
     </main>
 
-    <footer id="footer-text">
-        PriceFlow Egypt © 2026. As an Amazon Associate, we earn from qualifying purchases.
+    <footer>
+        <p>PriceFlow UK © 2026. As an Amazon Associate, we earn from qualifying purchases.</p>
+        <nav>
+            <a href="privacy.html" class="active">Privacy Policy</a>
+            <a href="contact.html">Contact Us</a>
+        </nav>
     </footer>
-
-    <script>
-        const translations = {
-            en: {
-                pageTitle: "About PriceFlow",
-                tagline: "Amazon EG laptop picks for shoppers in Egypt",
-                nav: {
-                    home: "Home",
-                    gaming: "Gaming",
-                    business: "Business",
-                    everyday: "Everyday",
-                    about: "About"
-                },
-                hero: {
-                    kicker: "About PriceFlow",
-                    title: "Built to help Egyptian shoppers compare laptops faster",
-                    description: "PriceFlow is a simple product comparison website that organizes laptop deals in Egypt into clear, easy-to-scan sections. The current catalog starts with HP models across gaming, business, and everyday use."
-                },
-                panels: {
-                    whatTitle: "What is PriceFlow?",
-                    whatText: "It is a lightweight catalog that surfaces laptop options with price, key specs, and a direct path to Amazon Egypt.",
-                    goalTitle: "Our Goal",
-                    goalText: "The goal is to present useful laptop picks in a clean format so visitors can move from comparison to purchase without unnecessary clutter.",
-                    disclosureTitle: "Affiliate Disclosure",
-                    disclosureText: "PriceFlow participates in affiliate programs. This means we may earn a commission when users purchase products through our links at no extra cost to them."
-                },
-                button: "Back to the catalog",
-                footer: "PriceFlow may earn commissions from affiliate links."
-            },
-            ar: {
-                pageTitle: "PriceFlow - من نحن",
-                tagline: "اختيارات لابتوبات HP لمتسوقي أمازون مصر",
-                nav: {
-                    home: "الرئيسية",
-                    gaming: "الألعاب",
-                    business: "الأعمال",
-                    everyday: "الاستخدام اليومي",
-                    about: "من نحن"
-                },
-                hero: {
-                    kicker: "من نحن",
-                    title: "تم تصميمه لمساعدة المتسوقين في مصر على مقارنة اللابتوبات بسرعة",
-                    description: "PriceFlow موقع بسيط لمقارنة المنتجات ينظم عروض اللابتوبات في مصر إلى أقسام واضحة وسهلة التصفح. يبدأ الكتالوج الحالي بموديلات HP في الألعاب والأعمال والاستخدام اليومي."
-                },
-                panels: {
-                    whatTitle: "ما هو PriceFlow؟",
-                    whatText: "هو كتالوج خفيف يعرض خيارات اللابتوبات مع السعر والمواصفات الأساسية ومسار مباشر إلى أمازون مصر.",
-                    goalTitle: "هدفنا",
-                    goalText: "الهدف هو تقديم اختيارات مفيدة بشكل مرتب حتى ينتقل الزائر من المقارنة إلى الشراء بدون ازدحام غير ضروري.",
-                    disclosureTitle: "إفصاح الأفيليت",
-                    disclosureText: "يشارك PriceFlow في برامج الأفيليت، وهذا يعني أننا قد نحصل على عمولة عندما يشتري المستخدمون المنتجات عبر روابطنا دون أي تكلفة إضافية عليهم."
-                },
-                button: "العودة إلى الكتالوج",
-                footer: "قد تربح PriceFlow عمولات من روابط الأفيليت."
-            }
-        };
-
-        const languageButtons = Array.from(document.querySelectorAll(".lang-btn"));
-        const uiElements = {
-            siteTagline: document.getElementById("site-tagline"),
-            navHome: document.getElementById("nav-home"),
-            navGaming: document.getElementById("nav-gaming"),
-            navBusiness: document.getElementById("nav-business"),
-            navEveryday: document.getElementById("nav-everyday"),
-            navAbout: document.getElementById("nav-about"),
-            kicker: document.getElementById("about-kicker"),
-            title: document.getElementById("about-title"),
-            description: document.getElementById("about-description"),
-            whatTitle: document.getElementById("about-what-title"),
-            whatText: document.getElementById("about-what-text"),
-            goalTitle: document.getElementById("about-goal-title"),
-            goalText: document.getElementById("about-goal-text"),
-            disclosureTitle: document.getElementById("about-disclosure-title"),
-            disclosureText: document.getElementById("about-disclosure-text"),
-            button: document.getElementById("about-back"),
-            footer: document.getElementById("footer-text")
-        };
-
-        let currentLanguage = "en";
-
-        function setLanguageButtonsActive(language) {
-            languageButtons.forEach((button) => {
-                const isActive = button.dataset.lang === language;
-                button.classList.toggle("active", isActive);
-                button.setAttribute("aria-pressed", String(isActive));
-            });
-        }
-
-        function applyLanguage(language) {
-            const nextLanguage = translations[language] ? language : "en";
-            const dictionary = translations[nextLanguage];
-
-            currentLanguage = nextLanguage;
-            document.documentElement.lang = nextLanguage;
-            document.documentElement.dir = nextLanguage === "ar" ? "rtl" : "ltr";
-            document.title = dictionary.pageTitle;
-
-            uiElements.siteTagline.textContent = dictionary.tagline;
-            uiElements.navHome.textContent = dictionary.nav.home;
-            uiElements.navGaming.textContent = dictionary.nav.gaming;
-            uiElements.navBusiness.textContent = dictionary.nav.business;
-            uiElements.navEveryday.textContent = dictionary.nav.everyday;
-            uiElements.navAbout.textContent = dictionary.nav.about;
-            uiElements.kicker.textContent = dictionary.hero.kicker;
-            uiElements.title.textContent = dictionary.hero.title;
-            uiElements.description.textContent = dictionary.hero.description;
-            uiElements.whatTitle.textContent = dictionary.panels.whatTitle;
-            uiElements.whatText.textContent = dictionary.panels.whatText;
-            uiElements.goalTitle.textContent = dictionary.panels.goalTitle;
-            uiElements.goalText.textContent = dictionary.panels.goalText;
-            uiElements.disclosureTitle.textContent = dictionary.panels.disclosureTitle;
-            uiElements.disclosureText.textContent = dictionary.panels.disclosureText;
-            uiElements.button.textContent = dictionary.button;
-            uiElements.footer.textContent = dictionary.footer;
-
-            setLanguageButtonsActive(nextLanguage);
-
-            try {
-                localStorage.setItem("priceflow-language", nextLanguage);
-            } catch (error) {
-                void error;
-            }
-        }
-
-        languageButtons.forEach((button) => {
-            button.addEventListener("click", () => {
-                applyLanguage(button.dataset.lang);
-            });
-        });
-
-        const savedLanguage = (() => {
-            try {
-                return localStorage.getItem("priceflow-language");
-            } catch (error) {
-                return null;
-            }
-        })();
-
-        const preferredLanguage = savedLanguage === "ar" || savedLanguage === "en"
-            ? savedLanguage
-            : (navigator.language && navigator.language.toLowerCase().startsWith("ar") ? "ar" : "en");
-
-        applyLanguage(preferredLanguage);
-    </script>
 </body>
 
 </html>
